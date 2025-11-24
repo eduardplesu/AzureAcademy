@@ -236,7 +236,7 @@
 
 ![Upload](../assets/images/lab2img/8.png)
 
-12. Selectează fișierul `background.jpg` de pe stația ta și apasă **Upload**.
+12. Selectează fișierul `background.jpg` din folderul assets > files și apasă **Upload**.
 13. După ce fișierul a fost încărcat, dă click pe `background.jpg` în lista de blobs.
 14. În panoul din dreapta, la secțiunea **Properties**, identifică câmpul **URL**.
 15. Copiază valoarea completă a câmpului **URL** (link-ul public al fișierului).
@@ -375,7 +375,7 @@ Dacă scriptul a rulat cu succes:
 
 
 5. Deschide **This PC** și verifică apariția drive-ului de rețea.
-6. Copiază un fișier de test (ex. un `.txt` sau `.jpg`) în acest drive.
+6. Copiază un fișier de test (ex. un `.txt` sau `.jpg`) în acest drive de ex. fișierul mediu.png din assets > files.
 
 </details>
 
